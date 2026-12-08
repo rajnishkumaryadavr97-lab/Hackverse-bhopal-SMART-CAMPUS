@@ -1,0 +1,1045 @@
+{
+  "users": [
+    {
+      "id": "usr_6d809e9d-835",
+      "fullName": "Rajnish Kumar",
+      "email": "rajnishkumaryadavr97@gmail.com",
+      "passwordHash": "$2b$10$x81K70vuRh7jKBu8cgkJ7uT1v0F.WUwWS9Vg776HaLK.OKU5Z0k8u",
+      "role": "student",
+      "verificationStatus": "pending",
+      "emailVerified": false,
+      "department": "Computer Science & Engineering",
+      "createdAt": "2026-12-08T07:04:05.755Z",
+      "updatedAt": "2026-12-08T07:04:05.755Z"
+    }
+  ],
+  "studentProfiles": [
+    {
+      "id": "stu_d7fdc789-853",
+      "userId": "usr_6d809e9d-835",
+      "enrollmentNumber": "0131CS251145",
+      "rollNumber": "23",
+      "department": "Computer Science & Engineering",
+      "section": "B",
+      "academicYear": "2nd Year",
+      "interests": [
+        "AI & Computing",
+        "Campus Events"
+      ],
+      "createdAt": "2026-12-08T07:04:05.755Z"
+    }
+  ],
+  "teacherProfiles": [],
+  "workerProfiles": [],
+  "collegeRecords": [
+    {
+      "id": "rec_st_1",
+      "recordType": "student",
+      "identifier": "CS2026001",
+      "secondaryIdentifier": "26CS101",
+      "fullName": "Aarav Sharma",
+      "email": "aarav.sharma@campusone.edu",
+      "department": "Computer Science & Engineering",
+      "extraInfo": "Section A · 3rd Year",
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "rec_st_2",
+      "recordType": "student",
+      "identifier": "CS2026002",
+      "secondaryIdentifier": "26CS102",
+      "fullName": "Priya Patel",
+      "email": "priya.patel@campusone.edu",
+      "department": "Computer Science & Engineering",
+      "extraInfo": "Section A · 2nd Year",
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "rec_st_3",
+      "recordType": "student",
+      "identifier": "EC2026014",
+      "secondaryIdentifier": "26EC214",
+      "fullName": "Rohan Kulkarni",
+      "email": "rohan.k@campusone.edu",
+      "department": "Electronics & Communication",
+      "extraInfo": "Section B · 3rd Year",
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "rec_st_4",
+      "recordType": "student",
+      "identifier": "ME2026008",
+      "secondaryIdentifier": "26ME108",
+      "fullName": "Ananya Verma",
+      "email": "ananya.verma@campusone.edu",
+      "department": "Mechanical Engineering",
+      "extraInfo": "Section A · 4th Year",
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "rec_tc_1",
+      "recordType": "teacher",
+      "identifier": "EMP-CSE-104",
+      "secondaryIdentifier": "Associate Professor",
+      "fullName": "Dr. Meera Nair",
+      "email": "meera.nair@campusone.edu",
+      "department": "Computer Science & Engineering",
+      "extraInfo": "Turing Block · Room T-304",
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "rec_tc_2",
+      "recordType": "teacher",
+      "identifier": "EMP-ECE-209",
+      "secondaryIdentifier": "Professor",
+      "fullName": "Prof. Arvind Rao",
+      "email": "arvind.rao@campusone.edu",
+      "department": "Electronics & Communication",
+      "extraInfo": "Maxwell Wing · Room M-210",
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept_cs",
+      "code": "CSE",
+      "name": "Computer Science & Engineering",
+      "headOfDepartment": "Dr. Meera Nair",
+      "building": "Turing Block"
+    },
+    {
+      "id": "dept_ec",
+      "code": "ECE",
+      "name": "Electronics & Communication",
+      "headOfDepartment": "Prof. Arvind Rao",
+      "building": "Maxwell Wing"
+    },
+    {
+      "id": "dept_me",
+      "code": "ME",
+      "name": "Mechanical Engineering",
+      "headOfDepartment": "Dr. Vikram Sethi",
+      "building": "Watt Workshop"
+    },
+    {
+      "id": "dept_ba",
+      "code": "MBA",
+      "name": "Management & Innovation",
+      "headOfDepartment": "Dr. Elena Rostova",
+      "building": "Atrium Hall"
+    }
+  ],
+  "libraries": [
+    {
+      "id": "lib_central_01",
+      "name": "Central Smart Library",
+      "building": "Knowledge Pavilion",
+      "floors": [
+        1,
+        2
+      ],
+      "entryQrCode": "CAMPUSONE-LIB-ENTRY-CENTRAL-01",
+      "reservationTimeoutMinutes": 15
+    }
+  ],
+  "librarySeats": [
+    {
+      "id": "seat_f1-q01",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F1-Q01",
+      "floor": 1,
+      "section": "Quiet Study East",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F1-Q01",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f1-q02",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F1-Q02",
+      "floor": 1,
+      "section": "Quiet Study East",
+      "hasPowerOutlet": false,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F1-Q02",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f1-q03",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F1-Q03",
+      "floor": 1,
+      "section": "Quiet Study East",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F1-Q03",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f1-q04",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F1-Q04",
+      "floor": 1,
+      "section": "Quiet Study East",
+      "hasPowerOutlet": false,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F1-Q04",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f1-q05",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F1-Q05",
+      "floor": 1,
+      "section": "Quiet Study East",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F1-Q05",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f1-q06",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F1-Q06",
+      "floor": 1,
+      "section": "Quiet Study East",
+      "hasPowerOutlet": false,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F1-Q06",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f1-q07",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F1-Q07",
+      "floor": 1,
+      "section": "Quiet Study East",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F1-Q07",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f1-q08",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F1-Q08",
+      "floor": 1,
+      "section": "Quiet Study East",
+      "hasPowerOutlet": false,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F1-Q08",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f1-c01",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F1-C01",
+      "floor": 1,
+      "section": "Collaborative Pods",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F1-C01",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f1-c02",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F1-C02",
+      "floor": 1,
+      "section": "Collaborative Pods",
+      "hasPowerOutlet": false,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F1-C02",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f1-c03",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F1-C03",
+      "floor": 1,
+      "section": "Collaborative Pods",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F1-C03",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f1-c04",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F1-C04",
+      "floor": 1,
+      "section": "Collaborative Pods",
+      "hasPowerOutlet": false,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F1-C04",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f2-r01",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F2-R01",
+      "floor": 2,
+      "section": "Research & Coding Deck",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F2-R01",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f2-r02",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F2-R02",
+      "floor": 2,
+      "section": "Research & Coding Deck",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F2-R02",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f2-r03",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F2-R03",
+      "floor": 2,
+      "section": "Research & Coding Deck",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F2-R03",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f2-r04",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F2-R04",
+      "floor": 2,
+      "section": "Research & Coding Deck",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F2-R04",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f2-r05",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F2-R05",
+      "floor": 2,
+      "section": "Research & Coding Deck",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F2-R05",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f2-r06",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F2-R06",
+      "floor": 2,
+      "section": "Research & Coding Deck",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F2-R06",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f2-r07",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F2-R07",
+      "floor": 2,
+      "section": "Research & Coding Deck",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F2-R07",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f2-r08",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F2-R08",
+      "floor": 2,
+      "section": "Research & Coding Deck",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F2-R08",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f2-w01",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F2-W01",
+      "floor": 2,
+      "section": "Window Reading Gallery",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F2-W01",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f2-w02",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F2-W02",
+      "floor": 2,
+      "section": "Window Reading Gallery",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F2-W02",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f2-w03",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F2-W03",
+      "floor": 2,
+      "section": "Window Reading Gallery",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F2-W03",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "seat_f2-w04",
+      "libraryId": "lib_central_01",
+      "seatNumber": "F2-W04",
+      "floor": 2,
+      "section": "Window Reading Gallery",
+      "hasPowerOutlet": true,
+      "status": "available",
+      "currentUserId": null,
+      "currentUserName": null,
+      "reservedUntil": null,
+      "qrCodeValue": "CAMPUSONE-SEAT-F2-W04",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    }
+  ],
+  "librarySessions": [],
+  "libraryReservations": [],
+  "canteenTables": [
+    {
+      "id": "table_t01",
+      "tableNumber": "T01",
+      "zone": "Main Atrium",
+      "capacity": 4,
+      "qrCodeValue": "CAMPUSONE-CANTEEN-TABLE-T01",
+      "active": true
+    },
+    {
+      "id": "table_t02",
+      "tableNumber": "T02",
+      "zone": "Main Atrium",
+      "capacity": 6,
+      "qrCodeValue": "CAMPUSONE-CANTEEN-TABLE-T02",
+      "active": true
+    },
+    {
+      "id": "table_t03",
+      "tableNumber": "T03",
+      "zone": "Main Atrium",
+      "capacity": 4,
+      "qrCodeValue": "CAMPUSONE-CANTEEN-TABLE-T03",
+      "active": true
+    },
+    {
+      "id": "table_t04",
+      "tableNumber": "T04",
+      "zone": "Main Atrium",
+      "capacity": 6,
+      "qrCodeValue": "CAMPUSONE-CANTEEN-TABLE-T04",
+      "active": true
+    },
+    {
+      "id": "table_t05",
+      "tableNumber": "T05",
+      "zone": "Courtyard Terrace",
+      "capacity": 4,
+      "qrCodeValue": "CAMPUSONE-CANTEEN-TABLE-T05",
+      "active": true
+    },
+    {
+      "id": "table_t06",
+      "tableNumber": "T06",
+      "zone": "Courtyard Terrace",
+      "capacity": 6,
+      "qrCodeValue": "CAMPUSONE-CANTEEN-TABLE-T06",
+      "active": true
+    },
+    {
+      "id": "table_t07",
+      "tableNumber": "T07",
+      "zone": "Courtyard Terrace",
+      "capacity": 4,
+      "qrCodeValue": "CAMPUSONE-CANTEEN-TABLE-T07",
+      "active": true
+    },
+    {
+      "id": "table_t08",
+      "tableNumber": "T08",
+      "zone": "Courtyard Terrace",
+      "capacity": 6,
+      "qrCodeValue": "CAMPUSONE-CANTEEN-TABLE-T08",
+      "active": true
+    }
+  ],
+  "menuItems": [
+    {
+      "id": "menu_1",
+      "name": "Spiced Paneer Herb Rice Bowl",
+      "description": "Char-grilled cottage cheese cubes over fragrant jeera basmati rice, roasted peppers, and lime coriander dressing.",
+      "category": "Meals",
+      "price": 165,
+      "prepMinutes": 10,
+      "imageUrl": "/src/assets/images/canteen_masala_bowl_1796711687853.jpg",
+      "available": true,
+      "isVeg": true
+    },
+    {
+      "id": "menu_2",
+      "name": "Artisan Pesto Sourdough Panini",
+      "description": "Pressed sourdough filled with basil pesto, fresh mozzarella, vine tomatoes, and cracked pepper.",
+      "category": "Sandwiches",
+      "price": 130,
+      "prepMinutes": 7,
+      "imageUrl": "/src/assets/images/canteen_artisan_sandwich_1796711689567.jpg",
+      "available": true,
+      "isVeg": true
+    },
+    {
+      "id": "menu_3",
+      "name": "Cold Brew Iced Oat Latte",
+      "description": "Slow-steeped house espresso poured over ice with creamy oat milk and subtle raw cane syrup.",
+      "category": "Beverages",
+      "price": 95,
+      "prepMinutes": 4,
+      "imageUrl": "/src/assets/images/canteen_cold_coffee_1796711689638.jpg",
+      "available": true,
+      "isVeg": true
+    },
+    {
+      "id": "menu_4",
+      "name": "Masala Chai & Bun Maska",
+      "description": "Cardamom ginger brewed tea paired with warm butter-toasted brioche bun.",
+      "category": "Snacks",
+      "price": 60,
+      "prepMinutes": 5,
+      "imageUrl": "",
+      "available": true,
+      "isVeg": true
+    },
+    {
+      "id": "menu_5",
+      "name": "Mediterranean Chickpea Wrap",
+      "description": "Whole-wheat lavash rolled with roasted chickpeas, tahini yogurt, pickled onions, and greens.",
+      "category": "Meals",
+      "price": 140,
+      "prepMinutes": 8,
+      "imageUrl": "",
+      "available": true,
+      "isVeg": true
+    },
+    {
+      "id": "menu_6",
+      "name": "Double Berry Protein Smoothie",
+      "description": "Blueberries, strawberries, Greek yogurt, and chia seeds blended fresh to order.",
+      "category": "Beverages",
+      "price": 110,
+      "prepMinutes": 4,
+      "imageUrl": "",
+      "available": true,
+      "isVeg": true
+    }
+  ],
+  "foodOrders": [
+    {
+      "id": "ord_hist_1",
+      "orderCode": "ORD-2401",
+      "userId": "system_demo_hist",
+      "customerName": "Campus Baseline Order",
+      "tableNumber": "T02",
+      "seatLabel": "Seat 2",
+      "items": [
+        {
+          "menuItemId": "menu_1",
+          "name": "Spiced Paneer Herb Rice Bowl",
+          "price": 165,
+          "quantity": 1
+        }
+      ],
+      "totalAmount": 165,
+      "paymentMethod": "cash_at_counter",
+      "status": "Delivered",
+      "estimatedMinutes": 10,
+      "notes": "",
+      "createdAt": "2026-12-08T04:42:29.586Z",
+      "updatedAt": "2026-12-08T05:42:29.586Z"
+    },
+    {
+      "id": "ord_hist_2",
+      "orderCode": "ORD-2402",
+      "userId": "system_demo_hist",
+      "customerName": "Campus Baseline Order",
+      "tableNumber": "T05",
+      "seatLabel": "Seat 1",
+      "items": [
+        {
+          "menuItemId": "menu_3",
+          "name": "Cold Brew Iced Oat Latte",
+          "price": 95,
+          "quantity": 2
+        }
+      ],
+      "totalAmount": 190,
+      "paymentMethod": "campus_wallet_demo",
+      "status": "Delivered",
+      "estimatedMinutes": 6,
+      "notes": "",
+      "createdAt": "2026-12-08T05:42:29.586Z",
+      "updatedAt": "2026-12-08T05:42:29.586Z"
+    }
+  ],
+  "lostFoundItems": [
+    {
+      "id": "lf_demo_1",
+      "reportType": "found",
+      "title": "Navy Canvas Backpack with Silver Headphones",
+      "description": "Found on the oak bench near the 1st-floor library reading windows. Has brass zippers and silver over-ear wireless headphones clipped to the strap.",
+      "category": "Bags & Accessories",
+      "location": "Central Smart Library · 1st Floor",
+      "imageUrl": "/src/assets/images/lost_found_laptop_bag_1796711690602.jpg",
+      "reporterId": "campus_desk",
+      "reporterName": "Library Front Desk",
+      "aiAnalysis": {
+        "summary": "Navy blue canvas backpack with brass zippers and silver Sony-style over-ear wireless headphones.",
+        "tags": [
+          "backpack",
+          "navy",
+          "canvas",
+          "headphones",
+          "silver",
+          "library"
+        ],
+        "primaryColors": [
+          "Navy Blue",
+          "Silver",
+          "Brass"
+        ],
+        "suggestedMatches": []
+      },
+      "status": "open",
+      "matchedItemId": null,
+      "messages": [],
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "lf_demo_2",
+      "reportType": "lost",
+      "title": "Texas Instruments Graphing Calculator",
+      "description": "Left my black TI-84 Plus CE calculator on the desk after the morning Linear Algebra lecture in Turing Block.",
+      "category": "Electronics",
+      "location": "Turing Block · Room T-202",
+      "imageUrl": "",
+      "reporterId": "campus_demo_student",
+      "reporterName": "Aarav Sharma (Demo)",
+      "aiAnalysis": {
+        "summary": "Black TI-84 Plus CE graphing calculator lost in Turing Block lecture room.",
+        "tags": [
+          "calculator",
+          "ti-84",
+          "electronics",
+          "black",
+          "turing block"
+        ],
+        "primaryColors": [
+          "Black"
+        ],
+        "suggestedMatches": []
+      },
+      "status": "open",
+      "matchedItemId": null,
+      "messages": [],
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    }
+  ],
+  "campusEvents": [
+    {
+      "id": "evt_1",
+      "title": "CampusOne MLH Innovation Hackathon 2026",
+      "description": "Build practical campus AI, sustainability, and civic-tech solutions across 24 hours with faculty mentors, hardware kits, and live demos in the Innovation Hub.",
+      "aiSummary": "24-hour student hackathon building campus AI & sustainability prototypes with mentorship and prizes.",
+      "category": "Hackathon",
+      "eventDate": "2026-12-09",
+      "eventTime": "09:00 AM - 06:00 PM",
+      "venue": "Atrium Innovation Hall",
+      "organizerId": "campus_events_office",
+      "organizerName": "Dr. Meera Nair",
+      "capacity": 180,
+      "bannerUrl": "/src/assets/images/event_hackathon_hall_1796711692266.jpg",
+      "approvalStatus": "approved",
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "evt_2",
+      "title": "Applied Gemini Multimodal Systems Workshop",
+      "description": "Hands-on technical session covering structured JSON extraction, multimodal vision classification, and safe server-side AI architecture for student builders.",
+      "aiSummary": "Technical workshop on multimodal vision analysis and structured AI endpoints.",
+      "category": "Workshop",
+      "eventDate": "2026-12-08",
+      "eventTime": "04:00 PM - 05:30 PM",
+      "venue": "Turing Block · Auditorium T-101",
+      "organizerId": "campus_events_office",
+      "organizerName": "CSE Student Chapter",
+      "capacity": 120,
+      "bannerUrl": "",
+      "approvalStatus": "approved",
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "evt_3",
+      "title": "Robotics & Embedded Systems Expo",
+      "description": "Live showcase of autonomous rovers, FPGA accelerators, and IoT smart energy nodes built by senior ECE and Mechanical teams.",
+      "aiSummary": "Showcase of student-built robotics, FPGA, and campus IoT hardware projects.",
+      "category": "Exhibition",
+      "eventDate": "2026-12-13",
+      "eventTime": "11:00 AM - 04:00 PM",
+      "venue": "Maxwell Wing · Courtyard Lab",
+      "organizerId": "campus_events_office",
+      "organizerName": "Prof. Arvind Rao",
+      "capacity": 250,
+      "bannerUrl": "",
+      "approvalStatus": "approved",
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    }
+  ],
+  "eventRegistrations": [],
+  "marketplaceListings": [
+    {
+      "id": "mkt_1",
+      "title": "Introduction to Algorithms (CLRS 4th Edition)",
+      "description": "Clean hardcover copy with zero highlighter marks. Ideal for CSE 3rd semester Data Structures & Algorithms.",
+      "category": "Textbook",
+      "department": "Computer Science & Engineering",
+      "price": 650,
+      "condition": "Like New",
+      "sellerId": "campus_demo_seller_1",
+      "sellerName": "Priya P.",
+      "status": "available",
+      "inquiries": [],
+      "reportsCount": 0,
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "mkt_2",
+      "title": "Digital Signal Processing Complete Lecture Notes",
+      "description": "Bound 140-page handwritten + printed formula sheets covering DFT, FFT, and IIR filter design.",
+      "category": "Notes",
+      "department": "Electronics & Communication",
+      "price": 180,
+      "condition": "Good",
+      "sellerId": "campus_demo_seller_2",
+      "sellerName": "Rohan K.",
+      "status": "available",
+      "inquiries": [],
+      "reportsCount": 0,
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "mkt_3",
+      "title": "Arduino Mega + Breadboard Sensor Starter Kit",
+      "description": "Includes ultrasonic sensor, DHT22, jumper cables, OLED display, and protective case.",
+      "category": "Lab Kit",
+      "department": "Electronics & Communication",
+      "price": 850,
+      "condition": "Mint",
+      "sellerId": "campus_demo_seller_3",
+      "sellerName": "Ananya V.",
+      "status": "available",
+      "inquiries": [],
+      "reportsCount": 0,
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "cmp_1",
+      "complaintCode": "CMP-1041",
+      "title": "Ceiling fan speed regulator unresponsive in Room T-204",
+      "description": "The third-row ceiling fan near the projector screen makes a humming noise and stays on low speed.",
+      "category": "Electricity",
+      "priority": "Medium",
+      "location": "Turing Block · Room T-204",
+      "imageUrl": "",
+      "reporterId": "campus_demo_student",
+      "reporterName": "Aarav Sharma",
+      "assignedWorkerId": null,
+      "assignedWorkerName": null,
+      "status": "Submitted",
+      "resolutionNotes": "",
+      "aiClassificationNote": "Categorized as Electricity (Medium priority) — electrical regulator inspection recommended.",
+      "createdAt": "2026-12-08T06:42:29.586Z",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "cmp_2",
+      "complaintCode": "CMP-1042",
+      "title": "Wi-Fi packet drops in Library 2nd Floor Research Deck",
+      "description": "CampusNet-5G disconnects every 10 minutes near seats F2-R05 through F2-R08.",
+      "category": "Internet connectivity",
+      "priority": "High",
+      "location": "Central Smart Library · Floor 2",
+      "imageUrl": "",
+      "reporterId": "campus_demo_student",
+      "reporterName": "Priya Patel",
+      "assignedWorkerId": null,
+      "assignedWorkerName": null,
+      "status": "In Progress",
+      "resolutionNotes": "IT team inspecting access point AP-LIB-2B firmware.",
+      "aiClassificationNote": "High priority network disruption affecting active library study zone.",
+      "createdAt": "2026-12-08T06:42:29.586Z",
+      "updatedAt": "2026-12-08T06:42:29.586Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_f6a96ae6-499",
+      "userId": "usr_6d809e9d-835",
+      "title": "Student Registration Pending Review",
+      "message": "Your student account was created and is awaiting administrator verification against official college records.",
+      "type": "account",
+      "link": "/dashboard",
+      "read": false,
+      "createdAt": "2026-12-08T07:04:05.757Z"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann_1",
+      "title": "Extended Central Library Hours During Mid-Semester Week",
+      "content": "The Central Smart Library will remain open from 7:00 AM until 11:30 PM Monday through Saturday. Students must check in via entrance QR and vacate seats cleanly on checkout to avoid reservation expiry penalties.",
+      "aiSummary": "Library open 7:00 AM–11:30 PM Mon–Sat; mandatory QR check-in and timely seat checkout.",
+      "department": "All Departments",
+      "authorId": "campus_admin",
+      "authorName": "Academic Operations Office",
+      "authorRole": "admin",
+      "pinned": true,
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    },
+    {
+      "id": "ann_2",
+      "title": "CSE Semester Project Milestone Reviews Schedule",
+      "content": "All 3rd-year Computer Science sections must submit architecture diagrams and live demo repositories by Friday 5:00 PM at Turing Block Lab T-301.",
+      "aiSummary": "3rd-year CSE project demos & diagrams due Friday 5:00 PM in Lab T-301.",
+      "department": "Computer Science & Engineering",
+      "authorId": "campus_faculty",
+      "authorName": "Dr. Meera Nair",
+      "authorRole": "teacher",
+      "pinned": false,
+      "createdAt": "2026-12-08T06:42:29.586Z"
+    }
+  ],
+  "campusLocations": [
+    {
+      "id": "loc_1",
+      "name": "Central Smart Library",
+      "code": "LIB-01",
+      "category": "Library",
+      "building": "Knowledge Pavilion",
+      "floor": "Floors 1 & 2",
+      "description": "QR-enabled quiet study hall, collaborative pods, and 2nd-floor coding research deck.",
+      "coordinates": {
+        "x": 48,
+        "y": 34,
+        "lat": 37.4279,
+        "lng": -122.1701
+      },
+      "hours": "07:00 AM - 11:30 PM",
+      "walkingNotes": "Walk north from Main Atrium Plaza past the reflecting courtyard; glass entrance is on your right."
+    },
+    {
+      "id": "loc_2",
+      "name": "Smart Canteen & Atrium Cafe",
+      "code": "CAN-01",
+      "category": "Canteen",
+      "building": "Student Commons",
+      "floor": "Ground Floor",
+      "description": "Digital table-QR dining hall serving hot meals, espresso bar, and grab-and-go snacks.",
+      "coordinates": {
+        "x": 26,
+        "y": 58,
+        "lat": 37.4271,
+        "lng": -122.1708
+      },
+      "hours": "07:30 AM - 09:00 PM",
+      "walkingNotes": "Located on the west side of the central quad, ground level."
+    },
+    {
+      "id": "loc_3",
+      "name": "Computer Lab & AI Research Studio",
+      "code": "LAB-T301",
+      "category": "Laboratory",
+      "building": "Turing Block",
+      "floor": "3rd Floor",
+      "description": "80-workstation Linux/GPU computing laboratory for algorithms, AI, and systems coursework.",
+      "coordinates": {
+        "x": 72,
+        "y": 28,
+        "lat": 37.4282,
+        "lng": -122.1689
+      },
+      "hours": "08:00 AM - 08:00 PM",
+      "walkingNotes": "Enter Turing Block East Wing, take the elevator to Floor 3, turn left past the faculty lounge."
+    },
+    {
+      "id": "loc_4",
+      "name": "Examination & Registrar Department",
+      "code": "ADM-102",
+      "category": "Administration",
+      "building": "Founders Admin Hall",
+      "floor": "1st Floor",
+      "description": "Official transcripts, exam hall tickets, academic verification, and grade records.",
+      "coordinates": {
+        "x": 52,
+        "y": 74,
+        "lat": 37.4267,
+        "lng": -122.1696
+      },
+      "hours": "09:00 AM - 05:00 PM",
+      "walkingNotes": "Straight south from the central clocktower walkway, ground lobby counter 2."
+    },
+    {
+      "id": "loc_5",
+      "name": "Atrium Innovation Hall",
+      "code": "AUD-01",
+      "category": "Auditorium",
+      "building": "Atrium Hall",
+      "floor": "Ground Floor",
+      "description": "Main collegiate hackathon venue, guest lectures, and student club showcases.",
+      "coordinates": {
+        "x": 34,
+        "y": 24,
+        "lat": 37.4284,
+        "lng": -122.1705
+      },
+      "hours": "08:00 AM - 10:00 PM",
+      "walkingNotes": "Northwest corner of campus next to the glass library bridge."
+    },
+    {
+      "id": "loc_6",
+      "name": "Dr. Meera Nair Office (CSE HOD)",
+      "code": "FAC-T304",
+      "category": "Faculty Office",
+      "building": "Turing Block",
+      "floor": "3rd Floor",
+      "description": "Department of Computer Science & Engineering Head Office and advising desk.",
+      "coordinates": {
+        "x": 76,
+        "y": 36,
+        "lat": 37.428,
+        "lng": -122.1687
+      },
+      "hours": "10:00 AM - 04:30 PM",
+      "walkingNotes": "Adjacent to Computer Lab T-301 on Turing Block Floor 3."
+    },
+    {
+      "id": "loc_7",
+      "name": "Electronics & Robotics Lab",
+      "code": "LAB-M205",
+      "category": "Laboratory",
+      "building": "Maxwell Wing",
+      "floor": "2nd Floor",
+      "description": "Oscilloscopes, embedded microcontroller benches, and PCB soldering stations.",
+      "coordinates": {
+        "x": 78,
+        "y": 64,
+        "lat": 37.427,
+        "lng": -122.1686
+      },
+      "hours": "08:30 AM - 06:30 PM",
+      "walkingNotes": "Southeast quad beside Watt Mechanical Workshop."
+    },
+    {
+      "id": "loc_8",
+      "name": "Lecture Hall T-202",
+      "code": "CLS-T202",
+      "category": "Classroom",
+      "building": "Turing Block",
+      "floor": "2nd Floor",
+      "description": "Tiered 110-seat smart classroom with dual laser projection and lecture capture.",
+      "coordinates": {
+        "x": 68,
+        "y": 42,
+        "lat": 37.4277,
+        "lng": -122.1691
+      },
+      "hours": "08:00 AM - 06:00 PM",
+      "walkingNotes": "Turing Block 2nd Floor central corridor."
+    }
+  ],
+  "aiChatHistories": []
+}

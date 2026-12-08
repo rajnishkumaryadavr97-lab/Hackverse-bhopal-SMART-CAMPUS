@@ -1,0 +1,10 @@
+{
+  "name": "CampusOne AI",
+  "description": "One Campus. One Platform. Smarter Experiences. Unified smart campus management platform powered by Gemini AI and real-time services.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
